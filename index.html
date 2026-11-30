@@ -199,7 +199,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px}
     </div>
     <button type="submit" class="btn btn-primary">Anmelden</button>
     <div class="error" id="err" role="alert"></div>
-    <div class="note">🔒 Private Seite für unsere Präsentation</div>
+    <div class="note">🔒 Private Seite 🔒</div>
   </form>
 </section>
 
@@ -277,8 +277,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px}
       showApp(chosen,data);
     }catch(ex){
       err.textContent = chosen==="Schule"
-        ? "Falscher Code. Bitte überprüfe deine Eingabe und versuche es noch einmal."
-        : "Falsches Passwort für diesen Namen. Bitte überprüfe Namen und Passwort und versuche es noch einmal.";
+        ? "Falscher Code! Bitte überprüfe deine Eingabe und versuche es noch einmal."
+        : "Falsches Passwort! Bitte überprüfe Namen und Passwort und versuche es noch einmal.";
       form.classList.remove("shake"); void form.offsetWidth; form.classList.add("shake");
       pw.select();
     }
